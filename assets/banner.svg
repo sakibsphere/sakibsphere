@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Nazrul Huda Sakib</title>
+  <desc id="d">SEO strategist and founder of Sakib's Sphere. Free, open-source local SEO tools.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E1240"/>
+      <stop offset="0.55" stop-color="#351C75"/>
+      <stop offset="1" stop-color="#5B3FB0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.5">
+      <stop offset="0" stop-color="#B4A7D6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#B4A7D6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+
+  <!-- Score ring around a map pin (the GBP Sphere mark) -->
+  <g transform="translate(985 150)">
+    <circle r="92" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="14"/>
+    <circle r="92" fill="none" stroke="#D9CFF5" stroke-width="14" stroke-linecap="round" stroke-dasharray="491 578" transform="rotate(-90)"/>
+    <path d="M0 -50c-22 0-38 16-38 37 0 28 38 66 38 66s38-38 38-66c0-21-16-37-38-37z" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cy="-13" r="14" fill="#351C75"/>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="70" y="118" fill="#D9CFF5" font-size="20" font-weight="600" letter-spacing="4">HI, I'M</text>
+    <text x="68" y="172" fill="#FFFFFF" font-size="54" font-weight="700">Nazrul Huda Sakib</text>
+    <text x="70" y="214" fill="#E7E1F8" font-size="24">SEO Strategist  ·  Founder of Sakib's Sphere</text>
+    <text x="70" y="252" fill="#B4A7D6" font-size="18">Local SEO  ·  Google Business Profile  ·  Free, open-source SEO tools</text>
+  </g>
+</svg>
