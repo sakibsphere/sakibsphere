@@ -2,6 +2,7 @@
 I do SEO for insurance agencies, brokers, clinics and law firms, helping them get found on Google, Maps and AI search. Sakib's Sphere is my personal brand.
 
 When I'm not doing client work, I build free, open-source tools for local SEOs.
+
 Featured: GBP Sphere · Account Switcher for Claude · Usage Meter for Claude
 
 Work with me: sakibsphere.com · me@sakibsphere.com
