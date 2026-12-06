@@ -1,16 +1,11 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Nazrul Huda Sakib, SEO strategist and founder of Sakib's Sphere" width="100%">
-</p>
+## Hi, I'm Sakib
+I do SEO for insurance agencies, brokers, clinics and law firms, helping them get found on Google, Maps and AI search. Sakib's Sphere is my personal brand.
 
-<p align="center">
-  <a href="https://sakibsphere.com"><img src="https://img.shields.io/badge/Website-sakibsphere.com-351C75?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://linkedin.com/in/sakibsphere"><img src="https://img.shields.io/badge/LinkedIn-sakibsphere-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/sakibsphere/GBP-Sphere"><img src="https://img.shields.io/badge/Project-GBP%20Sphere-5B3FB0?style=for-the-badge&logo=github&logoColor=white" alt="GBP Sphere"></a>
-</p>
+When I'm not doing client work, I build free, open-source tools for local SEOs.
+Featured: GBP Sphere · Account Switcher for Claude · Usage Meter for Claude
 
-<p align="center">
-  <a href="https://sakibsphere.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=5B3FB0&center=true&vCenter=true&width=640&lines=I+help+local+businesses+get+found+on+Google;Google+Business+Profile+audits+and+local+SEO;Building+free%2C+open-source+SEO+tools" alt="I help local businesses get found on Google"></a>
-</p>
+Work with me: sakibsphere.com · me@sakibsphere.com
+
 
 ## About me
 
